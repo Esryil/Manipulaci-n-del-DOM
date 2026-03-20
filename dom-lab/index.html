@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>DOM Lab</title>
+    <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+    <main class="card">
+        <h1 id="titulo">Panel de Noticias</h1>
+
+        <section class="controls">
+            <button id="btnCambiarTitulo">Cambiar título</button>
+            <button id="btnToggleDestacado">Alternar destacado</button>
+            <button id="btnCambiarImagen">Cambiar imagen</button>
+        </section>
+
+        <article id="nota"class="nota"data-id="A-1001">
+            <h2 class="nota__heading">Nueva actualización del sitio</h2>
+            <p class="nota__texto">Esta nota debe poder actualizarse con JavaScript.</p>
+            <img id="imgNota"alt="Imagen de nota"width="320"
+                src="https://upload.wikimedia.org/wikipedia/commons/3/3f/HST-SM4.jpeg"/>
+            <p class="muted">ID interno:<span id="idInterno"></span></p>
+        </article>
+        <section class="card"style="margin-top:16px;">
+            <h2>Administrador de noticias</h2>
+
+                <form id="formAdd"class="controls"autocomplete="off">
+                    <input id="inpTitulo"placeholder="Título"required/>
+                    <input id="inpTag"placeholder="Etiqueta (ej. UTSJR)"required/>
+                    <button type="submit">Agregar</button>
+                </form>
+
+                <!-- Búsqueda local -->
+                <div class="search-bar">
+                    <span class="search-icon">&#128269;</span>
+                    <input id="inpBuscar" type="search" placeholder="Buscar por título o etiqueta…" autocomplete="off"/>
+                    <span id="searchCount" class="search-count"></span>
+                </div>
+
+            <ul id="lista"class="lista"></ul>
+        </section>
+</main>
+
+<script src="./app.js"></script>
+</body>
+</html>
